@@ -25,8 +25,8 @@ sudo chmod 755 /usr/local/lib/docker/cli-plugins/docker-compose
 
 ```bash
 sudo yum -y install git
-git clone https://github.com/sonodaryunosuke/web34class.git
-cd web34class
+git clone https://github.com/epunos/README.md
+cd README.md
 ```
 
 ---
